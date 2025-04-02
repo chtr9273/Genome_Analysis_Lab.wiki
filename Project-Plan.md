@@ -11,6 +11,9 @@ RNA – seq data used for transcriptome analysis was also obtained from microbia
 # 3. Analyses and software
 ## 3.1. Basic Analyses
 
-The basic analyses in Table 1. below will be conducted as part of the project. The table also includes the software used for each analysis and the estimated running times.
+The basic analyses in the table below will be conducted as part of the project. The table also includes the software used for each analysis and the estimated running times.
 
 ![image](https://github.com/user-attachments/assets/7e7d4608-d4ba-4494-b10b-30e6a0966590)
+
+## 3.2. Extra analyses
+
