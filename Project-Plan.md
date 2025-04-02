@@ -9,6 +9,6 @@ The data was collected from microbial samples of Streptomyces rimosus subsp. rim
 RNA – seq data used for transcriptome analysis was also obtained from microbial samples. Paired-end sequencing data was obtained from the Illumina platform following library selection with cDNA. The sequencing data is stored in fastq format.
 
 # 3. Analyses and software
-> ## 3.1. Basic Analyses
+## 3.1. Basic Analyses
   
      
