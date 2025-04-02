@@ -6,5 +6,9 @@ In the article “Systems biology of industrial oxytetracycline production in St
 
 The data was collected from microbial samples of Streptomyces rimosus subsp. rimosus strain HP126. The DNA data consists of two different libraries. The first library is whole genome sequencing (WGS) single end long reads obtained through Oxford Nanopore Technologies. The other library is WGS paired-end short reads obtained through the Illumina sequencing platform. Both libraries were selected in a random fragmentation manner and had their data stored in the fastq format.
 
-RNA – seq data used for transcriptome analysis was also obtained from microbial samples. Paired-end sequencing data was obtained from the Illumina platform following library selection with cDNA. The sequencing data is stored in fastq format. 
+RNA – seq data used for transcriptome analysis was also obtained from microbial samples. Paired-end sequencing data was obtained from the Illumina platform following library selection with cDNA. The sequencing data is stored in fastq format.
+
+# 3. Analyses and software
+> ## 3.1. Basic Analyses
+  
      
