@@ -13,4 +13,4 @@ RNA – seq data used for transcriptome analysis was also obtained from microbia
 
 The basic analyses in Table 1. below will be conducted as part of the project. The table also includes the software used for each analysis and the estimated running times.
 
-![image](https://github.com/user-attachments/assets/63eba363-fde1-40de-8b6b-35f2465f5527)
+![image](https://github.com/user-attachments/assets/7e7d4608-d4ba-4494-b10b-30e6a0966590)
