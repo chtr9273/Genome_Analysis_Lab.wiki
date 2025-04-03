@@ -15,9 +15,21 @@ The basic analyses in the table below will be conducted as part of the project. 
 
 ![image](https://github.com/user-attachments/assets/9b6c23f4-6d30-475d-b731-06f0c8e38158)
 
+The expected workflow will start with quality control of the raw short paired read data for both DNA and RNA. Trimming follows with another quality control step is performed to conclude data preprocessing.
+
+After preprocessing the genome assembly is performed with Flye and nanopore data (single long reads) with the quality of assessed genome being investigated with two different software (QUAST and MUMerplot). The DNA is mapped and polishing with the Illumina data is done.  The obtained genome is then annotated with Prokka.
+
+Synteny analysis with Blastn is the next step before finally moving into differential gene expression after which file conversion to compressed BAM format is pipelined. The BAM file is loaded int HTseq for reading counting. An, R script is prepared for DESeq2 and run to conclude differential gene expression analysis.   
+
 ## 3.2. Extra analyses
 
+If time allows for it a couple of extra analyses will be conducted. The analyses in question are presented in the table below which once again describes analysis/process, software to be used and estimated run time.  
+
 ![image](https://github.com/user-attachments/assets/a1c851bb-9aca-468e-88c2-272430376dcd)
+
+The two analyses that will be conducted are annotation refinement with Prokka and eggNOGmapper and metabolic pathway reconstruction with Pathwaytools.
+
+## 3.3 Risk Assessment
 
 # 4. Time plan
 
