@@ -39,11 +39,16 @@ The risk assessment and time management plan are presented in section 4. Time pl
 
 # 4. Time plan
 
-![image](https://github.com/user-attachments/assets/4ddaed97-59d3-4bc0-985e-36c8128284d9)
+The table below shows the constructed time management plan in terms of when each process should be executed and finished while also listing the required software. The estimated time is the time expected to run the analysis with a buffer for technical issues included in the estimation. for analyses requiring RNA data the the run time from the lab manual has been multiplied by three to accommodate for multiple runs required. The estimated run time has also been overestimated by to accommodate that it does not time out when running on Uppmax. 
+
+Additionally, the deadlines and mandatory attendance lab sessions are also present and colored red and blue respectively.  
+
+![image](https://github.com/user-attachments/assets/eda556a1-5b22-4f6b-a809-581fbd46b251)
 
 # 5. Data Management plan
-Genome_Analysis_Lab/
+## 5.1. Folder tructure
 
+Genome_Analysis_Lab/
 * 0_Data/
    * raw_data/
       * Short_read_DNA_data/
@@ -108,5 +113,11 @@ Genome_Analysis_Lab/
       * Output
          * output file from Pathwaytools
 
+## 5.2. Comments regarding data management
+
+The folder structure presented in 5.1. is preliminary and may change during the project due to unforeseen circumstances that may occur throughout the project.
+
+# 6. References
+[1]. Beganovic, S., Rückert-Reed, C., Sucipto, H. et al. Systems biology of industrial oxytetracycline production in Streptomyces rimosus: the secrets of a mutagenized hyperproducer. Microb Cell Fact 22, 222 (2023). https://doi.org/10.1186/s12934-023-02215-x(https://doi.org/10.1186/s12934-023-02215-x)
 
 
