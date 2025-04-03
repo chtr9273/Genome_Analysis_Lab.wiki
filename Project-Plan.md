@@ -31,6 +31,12 @@ The two analyses that will be conducted are annotation refinement with Prokka an
 
 ## 3.3 Risk Assessment
 
+The basic process that has the highest estimated running time is genome assembly with Flye at two hours. Generally, most analyses have a lower estimated running time which is promising in terms of time management.
+
+When looking at the extra analyses what immediately stands out is the 13 hour estimated run time for eggNOGmapper. It is therefore important that instructions regarding the software are carefully read since fewer runs will be feasible which minimizes margin for error. Additionally, Pathway tools is a software not from the manual which means that no estimated running time was available. Furthermore, since the software was not from the lab manual instructions will have to be read carefully.
+
+The risk assessment and time management plan are presented in section 4. Time plan.   
+
 # 4. Time plan
 
 ![image](https://github.com/user-attachments/assets/4ddaed97-59d3-4bc0-985e-36c8128284d9)
