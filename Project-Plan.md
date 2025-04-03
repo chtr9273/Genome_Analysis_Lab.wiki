@@ -24,8 +24,22 @@ The basic analyses in the table below will be conducted as part of the project. 
 ![image](https://github.com/user-attachments/assets/292d222a-61ce-4c37-8711-176105d1e3d6)
 
 # 5. Data Management plan
-
 Genome_Analysis_Lab
+
+Data
+* Metadata
+   *Sample_information files
+
+code
+* preprocess.sh
+* assembly.sh
+* annotation.sh
+* comp_genomics.sh
+* diff_exp.sh
+* annot_ref.sh
+* met_path.sh
+
+analyses
 * 1_preprocessing
    * fastQC_DNA_raw
       * fastQC_DNA_raw.txt
@@ -41,13 +55,39 @@ Genome_Analysis_Lab
       * fastQC_RNA_trimmed datafile
 
 * 2_Assembly
-   * 
-      * fastQC_DNA_raw.txt
-   * fastQC_DNA_trimmed
-      * fastQC_DNA_trimmed.txt
-   * fastQC_RNA_raw
-      * fastQC_RNA_raw.txt
-   * fastQC_DNA_trimmed
-      * fastQC_RNA_trimmed.txt
+   * genome_assembly
+      * genome assembly software output file
+   * DNA_mapping
+      * DNA mapping software output file
+   * polishing
+      * polishing software output file
+
+* 3_Annotation
+   * output
+      * genome annotation output file
+
+* 4_comparative genomics
+   * Synteny
+      * blastn output file
+
+* 5_Differential expression
+   * RNA mapping
+      * output file in BAM format
+   * Read counting
+      * output file from HTseq
+   * DE-expression
+      * DEseq.R
+         * Output file after runing DEseq.R
+
+* 6_Annotation refinement
+   * output
+      * output file from Prokka
+      * output file from eggNOGmapper
+
+
+* 6_Metabolic reconstruction
+   * Output
+      * output file from Pathwaytools
+
 
 
