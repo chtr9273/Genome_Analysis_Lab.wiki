@@ -19,4 +19,9 @@ The basic analyses in the table below will be conducted as part of the project. 
 
 ![image](https://github.com/user-attachments/assets/a1c851bb-9aca-468e-88c2-272430376dcd)
 
+# 4. Time plan
+
+![image](https://github.com/user-attachments/assets/292d222a-61ce-4c37-8711-176105d1e3d6)
+
+
 
