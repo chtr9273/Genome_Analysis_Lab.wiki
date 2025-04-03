@@ -1,6 +1,6 @@
 # 1. Goals and Aims
 
-In the article “Systems biology of industrial oxytetracycline production in Streptomyces rimosus: the secrets of a mutagenized hyperproducer” by Beganovic et al (2023) a multiomics study analyzed the underlying mechanisms of oxytetracycline production in mutant strain HP126. The genome and transcriptome analysis part of the article introduced three strains of S.rimosus, wild type strain R7, oxytetracycline HP126 and novel microbial chassis strain HP126 Δv3. The goal of the project is to attempt to repeat the genome and transcriptome analysis part of the study with regards to HP126 and attempt to obtain similar results.
+In the article “Systems biology of industrial oxytetracycline production in Streptomyces rimosus: the secrets of a mutagenized hyperproducer” by Beganovic et al (2023)[1] a multiomics study analyzed the underlying mechanisms of oxytetracycline production in mutant strain HP126. The genome and transcriptome analysis part of the article introduced three strains of S.rimosus, wild type strain R7, oxytetracycline HP126 and novel microbial chassis strain HP126 Δv3. The goal of the project is to attempt to repeat the genome and transcriptome analysis part of the study with regards to HP126 and attempt to obtain similar results.
 
 # 2. Sample and data information
 
