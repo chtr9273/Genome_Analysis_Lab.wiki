@@ -21,7 +21,7 @@ The basic analyses in the table below will be conducted as part of the project. 
 
 # 4. Time plan
 
-![image](https://github.com/user-attachments/assets/292d222a-61ce-4c37-8711-176105d1e3d6)
+![image](https://github.com/user-attachments/assets/4ddaed97-59d3-4bc0-985e-36c8128284d9)
 
 # 5. Data Management plan
 Genome_Analysis_Lab
