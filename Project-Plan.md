@@ -23,5 +23,31 @@ The basic analyses in the table below will be conducted as part of the project. 
 
 ![image](https://github.com/user-attachments/assets/292d222a-61ce-4c37-8711-176105d1e3d6)
 
+# 5. Data Management plan
+
+Genome_Analysis_Lab
+* 1_preprocessing
+   * fastQC_DNA_raw
+      * fastQC_DNA_raw.txt
+   * fastQC_DNA_trimmed
+      * fastQC_DNA_trimmed.txt
+   * fastQC_DNA_trimmed_data
+      * fastQC_DNA_trimmed datafile
+   * fastQC_RNA_raw
+      * fastQC_RNA_raw.txt
+   * fastQC_DNA_trimmed
+      * fastQC_RNA_trimmed.txt
+   * fastQC_RNA_trimmed_data
+      * fastQC_RNA_trimmed datafile
+
+* 2_Assembly
+   * 
+      * fastQC_DNA_raw.txt
+   * fastQC_DNA_trimmed
+      * fastQC_DNA_trimmed.txt
+   * fastQC_RNA_raw
+      * fastQC_RNA_raw.txt
+   * fastQC_DNA_trimmed
+      * fastQC_RNA_trimmed.txt
 
 
