@@ -17,3 +17,6 @@ The basic analyses in the table below will be conducted as part of the project. 
 
 ## 3.2. Extra analyses
 
+![image](https://github.com/user-attachments/assets/a1c851bb-9aca-468e-88c2-272430376dcd)
+
+
