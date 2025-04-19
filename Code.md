@@ -1,4 +1,4 @@
-In this page, the scripts used during the project will be explained
+In this page, the scripts used during the project will be explained. Ale code presented is supposed to be run from the Genome Analysis project main folder according to the data management plan in the project plan page.
 
 # 1. Quality control of raw data
 
