@@ -78,7 +78,6 @@ The following code was used to perform quality control with FastQC on the trimme
 #SBATCH -t 01:00:00
 #SBATCH -J Quality_control_trim
 #SBATCH --mail-type=ALL
-#SBATCH --mail-user christos.tricopoulos.9273@student.uu.se
 #SBATCH --output=output%x.%j.out
 
 module load bioinfo-tools
