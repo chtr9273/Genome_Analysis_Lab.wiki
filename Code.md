@@ -102,3 +102,28 @@ for file in Analyses/1_preprocessing/RNA_trimmed_data/*/*_paired.fq.gz; do
 done
 ```
 The code is almost identical to the on described in section 1. The only difference is that the input has been changed to reflect the position of the trimmed data.
+
+# 4. Genome Assembly
+
+To perform genome assembly with the long reads the following script was used. The software of choice was Flye.
+
+```
+#!/bin/bash -l
+#SBATCH -A uppmax2025-3-3
+#SBATCH -M snowy
+#SBATCH -p core
+#SBATCH -n 2
+#SBATCH -t 02:20:00
+#SBATCH -J Genome_Assembly
+#SBATCH --mail-type=ALL
+#SBATCH --output=output%x.%j.out
+
+module load bioinfo-tools
+module load Flye
+
+mkdir -p Analyses/2_Genome_Assembly/1_Flye_output/
+
+flye --nano-raw DATA/raw_data/DNA_long_reads/SRR24413066.fastq.gz \
+    --out-dir Analyses/2_Genome_Assembly/1_Flye_output/ -t 2
+```
+In the first step an output directory is created after which flye is called. `--nano-raw` describes the type of data used in the input while `--out-dir` is the output directory. `-t` are the number of threads to be used.
