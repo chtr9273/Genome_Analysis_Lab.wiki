@@ -12,7 +12,6 @@ The following code was used to perform quality control on short, paired Illumina
 #SBATCH -t 01:00:00
 #SBATCH -J Quality_controll_raw
 #SBATCH --mail-type=ALL
-#SBATCH --mail-user christos.tricopoulos.9273@student.uu.se
 #SBATCH --output=output%x.%j.out
 
 module load bioinfo-tools
@@ -50,7 +49,6 @@ The following script was used to trim the short DNA paired reads produced by Ill
 #SBATCH -t 0:30:00
 #SBATCH -J Trimming_DNA
 #SBATCH --mail-type=ALL
-#SBATCH --mail-user christos.tricopoulos.9273@student.uu.se
 #SBATCH --output=output%x.%j.out
 
 module load bioinfo-tools
@@ -65,4 +63,43 @@ trimmomatic PE \
     "$output_dir"/out_DNA2_paired.fq.gz "$output_dir"/out_DNA2_unpaired.fq.gz \
     ILLUMINACLIP:$TRIMMOMATIC_ROOT/adapters/TruSeq3-PE.fa:2:30:10 LEADING:3 TRAILING:3 SLIDINGWINDOW:4:20 MINLEN:50
 ```
-In the first step an output directory is created were the output from the "trimmomatic" command will be stored. When calling "trimmomatic" the input is defined while name for the output is defined. Finally, the parameters of the process are defined (The parameters in the code above are the most recently used, but were changed between runs).  
+In the first step an output directory is created were the output from the "trimmomatic" command will be stored. When calling "trimmomatic" the input is defined while name for the output is defined. Finally, the parameters of the process are defined (The parameters in the code above are the most recently used, but were changed between runs).
+
+# 3. Quality control of trimmed data
+
+The following code was used to perform quality control with FastQC on the trimmed data.
+```
+#!/bin/bash -l
+#!/bin/bash -l
+#SBATCH -A uppmax2025-3-3
+#SBATCH -M snowy
+#SBATCH -p core
+#SBATCH -n 2
+#SBATCH -t 01:00:00
+#SBATCH -J Quality_control_trim
+#SBATCH --mail-type=ALL
+#SBATCH --mail-user christos.tricopoulos.9273@student.uu.se
+#SBATCH --output=output%x.%j.out
+
+module load bioinfo-tools
+module load FastQC
+
+for file in Analyses/1_preprocessing/DNA_trimmed_data/*_paired.fq.gz; do
+    filename=$(basename "$file" .fq.gz)
+    folder="output_${filename}"
+    output_dir=Analyses/1_preprocessing/fastQC_DNA_trim/"$folder"
+
+    mkdir -p "$output_dir"
+    fastqc -o "$output_dir" "$file"
+done
+
+for file in Analyses/1_preprocessing/RNA_trimmed_data/*/*_paired.fq.gz; do
+    filename=$(basename "$file" .fq.gz)
+    folder="output_${filename}"
+    output_dir=Analyses/1_preprocessing/fastQC_RNA_trim/"$folder"
+
+    mkdir -p "$output_dir"
+    fastqc -o "$output_dir" "$file"
+done
+```
+The code is almost identical to the on described in section 1. The only difference is that the input has been changed to reflect the position of the trimmed data.
